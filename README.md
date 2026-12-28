@@ -4,7 +4,7 @@
 
 **Windows 原生本地 AI 模型管家**
 
-![Version](https://img.shields.io/badge/version-v0.26.4-b8875c?style=flat-square)
+![Version](https://img.shields.io/badge/version-v0.27.0-b8875c?style=flat-square)
 ![Platform](https://img.shields.io/badge/platform-Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-4b5563?style=flat-square)
 
@@ -17,16 +17,16 @@ Local AI Hub 是一个面向普通 Windows 用户的本地 AI 管理桌面应用
 ## 下载与安装
 
 - **系统要求**：Windows 10 / 11 x64
-- **最新版本**：v0.26.4（[查看发布页](https://github.com/i-am-cie/local-ai-hub-showcase/releases/tag/v0.26.4)）
-- **直接下载**：[LocalAIHub-Setup-0.26.4.exe](https://github.com/i-am-cie/local-ai-hub-showcase/releases/download/v0.26.4/LocalAIHub-Setup-0.26.4.exe)
-- **文件大小**：42,843,010 字节（约 40.9 MB）
-- **SHA-256**：`e2e962b1d339802acb0e37ac814576aae605c1ae3c01d595ee0ac3621d68e6e9`
+- **最新版本**：v0.27.0（[查看发布页](https://github.com/i-am-cie/local-ai-hub-showcase/releases/tag/v0.27.0)）
+- **直接下载**：[LocalAIHub-Setup-0.27.0.exe](https://github.com/i-am-cie/local-ai-hub-showcase/releases/download/v0.27.0/LocalAIHub-Setup-0.27.0.exe)
+- **文件大小**：42,923,993 字节（约 40.9 MB）
+- **SHA-256**：`0b38f47f5147b1103b46873f6820a7443017422352ef2039c3131a43e65ced16`
 - **源码（MIT 开源）**：[i-am-cie/local-ai-hub-next](https://github.com/i-am-cie/local-ai-hub-next)
 
 下载后可在 PowerShell 中校验安装包：
 
 ```powershell
-Get-FileHash .\LocalAIHub-Setup-0.26.4.exe -Algorithm SHA256
+Get-FileHash .\LocalAIHub-Setup-0.27.0.exe -Algorithm SHA256
 ```
 
 ## 问题与反馈
