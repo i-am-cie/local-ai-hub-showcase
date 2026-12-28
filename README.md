@@ -21,8 +21,8 @@ Local AI Hub 是一个面向普通 Windows 用户的本地 AI 管理桌面应用
 - **系统要求**：Windows 10 / 11 x64
 - **最新版本**：v0.25.3（[查看发布页](https://github.com/i-am-cie/local-ai-hub-showcase/releases/tag/v0.25.3)）
 - **直接下载**：[LocalAIHub-Setup-0.25.3.exe](https://github.com/i-am-cie/local-ai-hub-showcase/releases/download/v0.25.3/LocalAIHub-Setup-0.25.3.exe)
-- **文件大小**：42,753,314 字节（约 40.8 MB）
-- **SHA-256**：`614791d24712289c7866c57dfe72947dfd11eed8ca99db709e40a40bf89c037c`
+- **文件大小**：42,747,559 字节（约 40.8 MB）
+- **SHA-256**：`efb6d93fd72b9d24f3229c6d60f8787adaab3432eb381652d755fa27aded4d9f`
 
 下载后可在 PowerShell 中校验安装包：
 
