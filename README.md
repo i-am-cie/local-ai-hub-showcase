@@ -1,3 +1,9 @@
+> **已合并到主仓：[i-am-cie/local-ai-hub-next](https://github.com/i-am-cie/local-ai-hub-next)，请前往主仓下载、查看文档与反馈问题。**
+>
+> 本展示仓仅保留历史版本安装包，已归档、不再维护；后续版本只在主仓发布。
+>
+> 主仓 README 下载入口：https://github.com/i-am-cie/local-ai-hub-next#下载与安装
+
 <div align="center">
 
 # Local AI Hub
@@ -17,7 +23,7 @@ Local AI Hub 是一个面向普通 Windows 用户的本地 AI 管理桌面应用
 ## 下载与安装
 
 - **系统要求**：Windows 10 / 11 x64
-- **最新版本**：v0.29.3（[查看发布页](https://github.com/i-am-cie/local-ai-hub-showcase/releases/tag/v0.29.3)）
+- **历史版本（旧展示仓保留）**：v0.29.3（[查看发布页](https://github.com/i-am-cie/local-ai-hub-showcase/releases/tag/v0.29.3)；最新版本请前往主仓）
 - **直接下载**：[LocalAIHub-Setup-0.29.3.exe](https://github.com/i-am-cie/local-ai-hub-showcase/releases/download/v0.29.3/LocalAIHub-Setup-0.29.3.exe)
 - **文件大小**：43,079,547 字节（约 41.1 MB）
 - **SHA-256**：`cdc30a48e7f4b99f0843568fadd5efe2a5e6a2474eed8958055eb4546490aea3`
